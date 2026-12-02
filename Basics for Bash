@@ -34,3 +34,20 @@ awk = Powerful patteren scanning and processing language
 sort = Sort lines of text files
 uniq = report or omit repeated lines
 screen -s = Runs terminal sessions and long running scripts in the background so they stay active even if you disconect or close your terminal window
+
+Advanced Commands:
+
+chomd = Change file permissions
+whoami = Display the current user
+top = Display running processess
+ping = Send ICMP (Internet Control Message Protocol) echo requests to a host
+vim = Powerful text editor
+ssh = Connect to remote servers securely
+scp = Securely copy files between hosts
+chown = Change file ownership
+export = Set environment variables
+df = Display disk space usage
+find = Search for files and directories 
+ps = Display information about running processes
+apt-get or yum = Install, update, and manage software packages
+shutdown = Schedule a system shutdown or reboot
