@@ -1,4 +1,6 @@
 man = Manual 
+date = Provides Day of the week, Month, Day, 24 hour Time, Timezone, and Year
+time = Provides the time it took to run something
 ls = List files and directories in the current directory
 cd = Change current directory
 touch = Create new file
