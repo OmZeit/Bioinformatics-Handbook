@@ -1,6 +1,6 @@
 R has a wide range of basic commands for various different things you may need such as importing and inspecting data, working with the data, with finally plotting and saving it.
 
-Basics for Importing and Inspecting
+## Basics for Importing and Inspecting
 
 read.csv() = Imports a csv file
 read.delim() = Imports a tab-delimited file
@@ -11,7 +11,7 @@ str() = Displays the structure of the data set
 summary() = Provides summary statistics
 colnames() = Displays column names
 
-Basics for Working with the Data
+## Basics for Working with the Data
 
 data$column = Accesses a specific column
 data[1, ] = Selects the first row
@@ -20,7 +20,7 @@ s.na() = Identifies missing values
 sum() = Calculates a total
 subset() = Filters rows based on a condition
 
-Installing and Enabling Packages
+## Installing and Enabling Packages
 
 It is super important to remember to install and enable your packages before you get started
 
