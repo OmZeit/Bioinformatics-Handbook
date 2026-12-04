@@ -3,7 +3,7 @@
 R is a coding language that we use in bioinformatics as a way to analyze large quantities of data that we are given. While DGE (Differential Gene Expression) is a type of analysis performed using R. Biological research often includes complex data sets including genomic data, which involves DNA sequences and genetic information, and transcriptomic data, which focuses on RNA expression levels.
 
 
-## Understanding Gene Count Tables
+## Understanding why we use Gene Count Tables
 
 Gene count tables are commonly used in RNA sequencing to organize gene expression data. They allow researchers to see how a specific gene is expressed across different samples and conditions.
 
