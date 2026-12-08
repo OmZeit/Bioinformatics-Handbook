@@ -1,3 +1,5 @@
+#Tips for Bash!
+
 The best way to get a better understanding is to try it out in the terminal.
 Just experiment with using it and applying it.
 
@@ -9,11 +11,11 @@ It will also provide potential shortcuts when using the command.
 Make sure you import certain packages that are needed for the code 
 ex. import sys 
 
-Basic commands:
+##Basic commands:
 
 press q to exit
 
-Examples:
+###Examples:
 man ls
 cd projects
 cp file.txt copy.txt
@@ -48,7 +50,7 @@ mv backup.txt notes_backup.txt
 #9. List the files
 ls -l
 
-Wildcards: 
+##Wildcards: 
 
 *.txt = Matches zero or more characters (*)
 file?.txt = Matches exactly one character (?)
@@ -58,7 +60,7 @@ file[abc].txt = Matches any one character inside brackets ([abc])
 file[0-9].txt = Matches any one digit from 0 to 9 ([0-9])
 file[!abc].txt = Matches any one character except a, b, or c ([!abc])
 
-Combinations:
+##Combinations:
 
 ls *.txt =	Lists all .txt files
 cp *.txt =  backup/	Copies all .txt files into backup
@@ -68,7 +70,7 @@ cat chapter*.txt =	Displays matching chapter files
 touch file[1-5].txt	= Creates five numbered files
 
 
-Example:
+##Example:
 
 apple.txt
 banana.txt
@@ -83,7 +85,7 @@ ls *.txt
 ls a*
 ls file?.txt
 
-Pipelining: 
+##Pipelining: 
 
 | = takes standard output from on command and uses it has the standard input for another
 >	= Output redirection	Sends output into a file, overwriting existing content
@@ -96,7 +98,7 @@ ls > files.txt = runs ls uses the output and saves into files.txt
 sort < names.txt = takes content from names.txt and sorts them
 
 
-Parsing: 
+##Parsing: 
 
 - -d: Specifies the delimiter
 - -f: Specifies which fields to extract
@@ -114,7 +116,7 @@ wc -w	= Counts words
 wc -c	= Counts bytes
 wc -m	= Counts characters
 
-Examples:
+###Examples:
 
 Alex
 Sam
