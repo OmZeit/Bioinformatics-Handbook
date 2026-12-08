@@ -6,6 +6,9 @@ I'll break up this tips section for Basic commands, Wildcards, and Parsing.
 For any of those commands you can use man <command>. This will provide detailed information about that command.
 It will also provide potential shortcuts when using the command.
 
+Make sure you import certain packages that are needed for the code 
+ex. import sys 
+
 Basic commands:
 
 press q to exit
