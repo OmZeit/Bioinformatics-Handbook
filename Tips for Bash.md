@@ -5,11 +5,22 @@ Just experiment with using it and applying it.
 
 I'll break up this tips section for Basic commands, Wildcards, and Parsing.
 
-For any of those commands you can use man <command>. This will provide detailed information about that command.
-It will also provide potential shortcuts when using the command.
+For any of those commands you can use man \<command>. This will provide detailed information about that command. It will also provide potential shortcuts when using the command.
 
-Make sure you import certain packages that are needed for the code 
-ex. import sys 
+## Make sure you update your packages:
+
+sudo apt update =  Windows  
+
+brew install update = macOS
+
+sudo Windows and brew for macOS
+
+Depending on what you're doing you may need to install certain "Packages". 
+
+sudo apt install -y curl jq unzip tree = Installs "curl" "jq" "unzip" and "tree"
+
+echo "All tools installed successfully!" = When it has completed you can have it tell you it finished.
+
 
 ## Basic commands:
 
