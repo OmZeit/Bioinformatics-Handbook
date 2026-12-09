@@ -23,7 +23,19 @@ echo "All tools installed successfully!" = When it has completed you can have it
 
 ## Screens:
 
-If you are doing a project that requires long processing or computational things you can have implement a screen which provides a way to still have it work offline but still on the terminal (fix the wording) 
+If you are doing a project that requires long running commands, screens provide a way to continue within another shell without needing to be on the internet. You can have multiple open and running at the same time. 
+
+screen -S session_name = Start a named screen
+
+screen -ls = List all running sessions
+
+screen -r session_name = Reattach to a session
+
+screen -X -S session_name quit = Kill detached session
+
+Ctrl + a then d = Detach from screen
+
+exit = leave screen
 
 
 ## Basic commands:
