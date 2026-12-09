@@ -1,53 +1,95 @@
-Basic Commands:
+# Basic Commands:
 
 man = Manual 
+
 date = Provides Day of the week, Month, Day, 24 hour Time, Timezone, and Year
+
 time = Provides the time it took to run something
+
 pwd = Print working directory
+
 ls = List files and directories in the current directory
+
 cd = Change current directory
+
 touch = Create new file
+
 mkdir = Make a new directory
+
 cp = Copy files or directories
+
 mv = Move or rename files or directories
+
 rm = Remove files or directories 
+
 cat = Display the contents of a file
+
 less = View file with pagination for easier reading
+
 echo = Prints text or variable values to the terminal
 
-Wildcards:
 
-* = Zero or more characters (but ignores hidden files starting with a period)
+# Wildcards:
+
+\* = Zero or more characters (but ignores hidden files starting with a period)
+ 
 ? = One character (also ignores hidden files)
+
 A-Z = Any character between the supplied alphanumeric range
 
-Parsing: 
+
+# Parsing: 
 
 head = View the first few lines of a file
+
 tail = View the last few lines of a file
-cut = Extracts specfic sections from each line of a file or piped input and printing the result to standard output
+
+cut = Extracts specfic sections from each line of a file or piped input and printing the result to 
+standard output
+
 paste = Merges lines form multiple files horizontally
+
 sort = Sort lines of text files
+
 sed = Prints modified output to the terminal without altering the original file
+
 wc = Word, line, character, and byte count
+
 grep = Search for patterns in files
+
 screen -s = Runs terminal sessions and long running scripts in the background so they stay active even if you disconect or close your terminal window
+
 awk = Powerful patteren scanning and processing language
+
 uniq = report or omit repeated lines
 
-Advanced Commands:
+
+# Advanced Commands:
 
 chomd = Change file permissions
+
 whoami = Display the current user
+
 top = Display running processess
+
 ping = Send ICMP (Internet Control Message Protocol) echo requests to a host
+
 vim = Powerful text editor
+
 ssh = Connect to remote servers securely
+
 scp = Securely copy files between hosts
+
 chown = Change file ownership
+
 export = Set environment variables
+
 df = Display disk space usage
+
 find = Search for files and directories 
+
 ps = Display information about running processes
+
 apt-get or yum = Install, update, and manage software packages
+
 shutdown = Schedule a system shutdown or reboot
