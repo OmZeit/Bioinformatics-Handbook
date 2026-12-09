@@ -43,3 +43,19 @@ A useful package we can use for data analysis is "ggplot2"
 To install the package we will simply do install.packages("ggplot2")
 
 To enable the packages you would simply do library("ggplot2")
+
+## Working Directories & File Paths
+
+Before loading count data or saving figures in R, make sure your session is pointing to the right folder so relative file paths work reliably.
+
+### Check where you currently are
+
+getwd()
+
+### How to set your working directory
+
+setwd("/path/to/your/directory")
+
+### How to verify your files are in the directory
+
+list.files()
