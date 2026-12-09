@@ -21,6 +21,10 @@ sudo apt install -y curl jq unzip tree = Installs "curl" "jq" "unzip" and "tree"
 
 echo "All tools installed successfully!" = When it has completed you can have it tell you it finished.
 
+## Screens:
+
+If you are doing a project that requires long processing or computational things you can have implement a screen which provides a way to still have it work offline but still on the terminal (fix the wording) 
+
 
 ## Basic commands:
 
