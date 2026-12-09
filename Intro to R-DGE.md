@@ -31,3 +31,23 @@ Answer:
 GeneA has higher counts in treated samples than in either control sample, GeneB has similar counts across all four samples.
 
 So if we want to test whether a gene is differentially expressed, the anaylsis account for sequencing depth and variation between samples
+
+## Statistics!!
+
+Statistics is also very important for R since as mentioned above, R is a language we use to analyze large quantities of data that we are given, that even includes large amount of numbers and what exactly to do with them.
+
+### What are the commands for statistics in R?
+
+Mean: mean(x)
+
+Median: median(x)
+
+Measures of Dispersion (Spread)
+
+Standard deviation: sd(x)
+
+Variance: var(x)
+
+Range (minimum and maximum values): range(x)
+
+Minimum and maximum: min(x) and max(x)
