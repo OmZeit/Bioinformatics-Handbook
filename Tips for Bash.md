@@ -17,7 +17,7 @@ sudo Windows and brew for macOS
 
 Depending on what you're doing you may need to install certain "Packages". 
 
-sudo apt install -y curl jq unzip tree = Installs "curl" "jq" "unzip" and "tree"
+sudo apt install -y curl jq unzip tree = Installs "curl" "jq" "unzip" and "tree" (-y means yes to allow install)
 
 echo "All tools installed successfully!" = When it has completed you can have it tell you it finished.
 
@@ -84,6 +84,11 @@ mv backup.txt notes_backup.txt
 #9. List the files:
 ls -l
 
+## Nano
+
+Nano is a command line text editor that runs inside Bash where you can create and edit files. This is where you can write scripts and have it run in the main terminal. You MUST add shebang at the top of the nano file if you plan on executing the file. Shebang is \#!/bin/bash.
+
+nano file.txt name = create a nano file (.sh .py .whatever)
 
 ## Wildcards: 
 
