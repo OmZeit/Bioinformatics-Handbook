@@ -1,1 +1,3 @@
-Nano is another cool way you can do coding/bash. You can create code in nano and have bash execute that nano shell.
+Instead of editing in the terminal you can do edit things using nano.
+
+You can even have it execute code in a terminal. 
