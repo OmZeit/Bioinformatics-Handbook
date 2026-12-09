@@ -196,15 +196,23 @@ wc -m	= Counts characters
 ### Examples:
 
 Alex
+
 Sam
+
 Jordan
 
 20
+
 22
+
 21
 
 paste names.txt ages.txt = 
+
 Alex    20
+
 Sam     22
+
 Jordan  21
+
 
